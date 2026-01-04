@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initialscale=1.0" />
+    <meta name="description" content="Meu portfólio" />
+    <title>Portfólio</title>
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphoricons/web@2.1.1/src/regular/style.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphoricons/web@2.1.1/src/fill/style.css" />
+  </head>
+  <body>
+    <header id="header">
+      <div class="logo">
+        <!--Essa imagem você pode encontrar no link do FIGMA-->
+        <img src="" alt="logo do site" />
+      </div>
+      <nav id="navbar">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#projetos">Meus Projetos</a></li>
+          <li><a href="#contato" class="btn-contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="inicio">
+        <div class="hero-texto">
+          <h1> HEGEL </h1>
+          <p>
+            Web Developer e Designer de Interfaces focado em criar experiências
+            digitais incríveis.
+          </p>
+          <div class="hero-botoes">
+            <a href="#projetos" class="btn-primario">Meus Projetos</a>
+            <div class="redes-sociais">
+              <a href="#"><i class="ph-fill ph-linkedin-logo"> </i></a>
+              <a href="#"><i class="ph-fill ph-github-logo"> </i></a>
+              <a href="#"><i class="ph-fill ph-instagramlogo"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-imagem">
+          <!--A imagem daqui voce consegue pegar no FIGMA-->
+          <img
+            src="imagens/ilustracao.png"
+            alt="Ilustração de um programador"
+          />
+        </div>
+      </section>
+      <section id="habilidades">
+        <h2 class="titulo-secao">Minhas Habilidades</h2>
+        <div class="habilidades-grid">
+          <div class="card">
+            <i class="ph ph-file-html"></i>
+            <h3>HTML 5</h3>
+            <p>Criação de estrutura semântica para sites.</p>
+          </div>
+          <div class="card">
+            <i class="ph ph-palette"></i>
+            <h3>CSS 3</h3>
+            <p>Estilização, layout responsivo e animações.</p>
+          </div>
+          <div class="card">
+            <i class="ph ph-brackets-curly"></i>
+            <h3>JavaScript</h3>
+            <p>Interatividade e lógica de programação.</p>
+          </div>
+          <div class="card">
+            <i class="ph ph-atom"></i>
+            <h3>React.js</h3>
+            <p>Criação de interfaces baseadas em componentes.</p>
+          </div>
+          <div class="card">
+            <i class="ph ph-git-branch"></i>
+            <h3>Git & GitHub</h3>
+            <p>Versionamento de código e trabalho em equipe.</p>
+          </div>
+          <div class="card">
+            <i class="ph ph-code"></i>
+            <h3>TypeScript</h3>
+            <p>Códigos mais seguros e tipagem estática.</p>
+          </div>
+        </div>
+      </section>
+      <section id="projetos">
+        <h2 class="titulo-secao">Meus Projetos</h2>
+        <div class="projetos-grid">
+          <div class="card-projeto">
+            <div class="img-box">
+              <img src="imagens/projeto1.png" alt="Print do projeto" />
+            </div>
+            <div class="projeto-info">
+              <h3>Landing Page</h3>
+              <p>Uma página de vendas com design moderno e responsivo.</p>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+              <div class="botoes-projeto">
+                <a href="#">Ver Site</a>
+                <a href="#">Código</a>
+              </div>
+            </div>
+          </div>
+          <div class="card-projeto">
+            <div class="img-box">
+              <img
+                src="imagens/projeto2.png" alt="Print do projeto" />
+            </div>
+            <div class="projeto-info">
+              <h3>Dashboard</h3>
+              <p>Painel administrativo para controle de tarefas.</p>
+              <div class="tags">
+                <span>React</span>
+                <span>JS</span>
+              </div>
+              <div class="botoes-projeto">
+                <a href="#">Ver Site</a>
+                <a href="#">Código</a>
+              </div>
+            </div>
+          </div>
+          <div class="card-projeto">
+            <div class="img-box">
+              <img src="imagens/projeto3.png" alt="Print do projeto" />
+            </div>
+            <div class="projeto-info">
+              <h3>Blog Pessoal</h3>
+              <p>Blog minimalista para postagem de artigos técnicos.</p>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+              <div class="botoes-projeto">
+                <a href="#">Ver Site</a>
+                <a href="#">Código</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contato">
+        <div class="contato-header">
+          <h2 class="titulo-secao">Vamos Conversar?</h2>
+          <p>
+            Gostou do meu portfólio? Entre em contato para construirmos algo juntos.
+          </p>
+        </div>
+        <div class="contato-grid">
+          <div class="card-contato">
+            <i class="ph ph-envelope-simple"></i>
+            <h3>Email</h3>
+            <a href="mailto:hegelbn@gmail.com">Enviar mensagem</a>
+          </div>
+          <div class="card-contato">
+            <i class="ph ph-linkedin-logo"></i>
+            <h3>LinkedIn</h3>
+            <a href="https://www.linkedin.com/in/hegel-braga-21032817b" target="_blank">Conectar</a>
+          </div>
+          <div class="card-contato">
+            <i class="ph ph-whatsapp-logo"></i>
+            <h3>WhatsApp</h3>
+            <a href="#" target="_blank">Falar agora</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>© Todos os direitos reservados - 2026</p>
+      <p>Desenvolvido por <strong style="color: #7c3aed">HEGEL BRAGA NEPOMOCENO</strong></p>
+    </footer>
+  </body>
+</html>

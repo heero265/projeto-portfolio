@@ -1,0 +1,7 @@
+* {
+margin: 0; /*Zeramos o margin de todos os elementos*/
+padding: 0; /*Zeramos o padding de todos os elementos*/
+box-sizing: border-box;
+text-decoration: none; /*Removemos aquela linha dos links*/
+list-style: none; /*Removemos aquelas bolinhas da lista*/
+}
